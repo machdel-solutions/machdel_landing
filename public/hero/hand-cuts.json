@@ -1,0 +1,14 @@
+{
+  "source": "C:\\Users\\Antoine\\Desktop\\SCHOOL\\HIV2026\\PROJET\\release\\machdel_landing\\public\\images\\Creation_of_Adam_(Michelangelo)_Detail.jpg",
+  "outputs": [
+    {
+      "hand": "left",
+      "file": "C:\\Users\\Antoine\\Desktop\\SCHOOL\\HIV2026\\PROJET\\release\\machdel_landing\\public\\hero\\hand-left.png"
+    },
+    {
+      "hand": "right",
+      "file": "C:\\Users\\Antoine\\Desktop\\SCHOOL\\HIV2026\\PROJET\\release\\machdel_landing\\public\\hero\\hand-right.png"
+    }
+  ],
+  "notes": "Masks are tuned for Creation_of_Adam detail composition. Adjust handConfigs in scripts/make-adam-hands.mjs if needed."
+}
