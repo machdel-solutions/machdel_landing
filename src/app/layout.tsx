@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/react";
 import { Jomolhari, Manrope, Newsreader } from "next/font/google";
 import "./globals.css";
 
@@ -46,7 +47,10 @@ export default function RootLayout({
       lang="en"
       className={`${newsreader.variable} ${manrope.variable} ${jomolhari.variable} h-full`}
     >
-      <body className="min-h-full">{children}</body>
+      <body className="min-h-full">
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
