@@ -22,17 +22,17 @@ const jomolhari = Jomolhari({
 });
 
 export const metadata: Metadata = {
-  title: "Machdel | Build Better QA with Qaos",
+  title: "machdel∇ | Build Better QA with Qaos",
   description:
-    "Machdel is building Qaos, an intelligent quality assurance agent that tests your product like a human would.",
+    "machdel∇ is building Qaos, an intelligent quality assurance agent that tests your product like a human would.",
   openGraph: {
-    title: "Machdel | Build Better QA with Qaos",
+    title: "machdel∇ | Build Better QA with Qaos",
     description:
-      "Meet Machdel and discover Qaos, our quality assurance agent for modern product teams.",
+      "Meet machdel∇ and discover Qaos, our quality assurance agent for modern product teams.",
     type: "website",
     locale: "en_US",
     url: "https://machdel.com",
-    siteName: "Machdel",
+    siteName: "machdel∇",
   },
 };
 

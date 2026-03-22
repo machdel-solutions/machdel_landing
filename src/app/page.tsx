@@ -34,7 +34,7 @@ export default function Home() {
 
       <header className="topbar" aria-label="Primary">
         <a className="brand-mark" href="#hero">
-          Machdel
+          machdel∇
         </a>
         <nav className="topnav" aria-label="Sections">
           <a href="#philosophy">Philosophy</a>
@@ -168,14 +168,9 @@ export default function Home() {
       </section>
 
       <footer className="site-footer">
-        <p className="footer-brand">Machdel</p>
-        <nav aria-label="Legal">
-          <a href="#">Privacy</a>
-          <a href="#">Terms</a>
-          <a href="mailto:help@machdel.com">Contact</a>
-        </nav>
+        <p className="footer-brand">machdel∇</p>
         <p className="footer-copy">
-          © {new Date().getFullYear()} Machdel. All rights reserved.
+          © 2026 machdel solutions. All rights reserved.
         </p>
       </footer>
     </main>
