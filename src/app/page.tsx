@@ -140,7 +140,7 @@ export default function Home() {
                 real users.
               </p>
               <a
-                href="https://qoas.machdel.com"
+                href="https://qaos.machdel.com"
                 target="_blank"
                 rel="noreferrer"
               >
